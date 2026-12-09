@@ -1,0 +1,61 @@
+[run-demo] 服务地址 http://127.0.0.1:4173/ ，开始 Chrome 全流程走查…
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS · 首次打开脚本响应体 ≤ 200 KiB
+PASS · 解析器: 相邻合并标题不产生事项且不串并
+PASS · 解析器: 跨组同名按码区分为两条
+PASS · 解析器: 跨行日期映射到被合并覆盖的行
+PASS · 解析器: 同站说明锚点解析为正文
+PASS · 解析器: 接待投影不含私有/外站/内嵌特征
+PASS · Chrome 导入 V1：识别 80 条 / 跳过 5 个合并标题行
+PASS · 馆员可预览原稿且可见私有改稿备注
+PASS · 发放 T1 -> 回执 HB-20261209-T1-V1（27 条）
+PASS · 第 1 次打印 T1 PDF ≤ 2MiB
+PASS · 发放 T2 -> 回执 HB-20261209-T2-V1（27 条）
+PASS · 第 2 次打印 T2 PDF ≤ 2MiB
+PASS · 发放 T3 -> 回执 HB-20261209-T3-V1（26 条）
+PASS · 第 3 次打印 T3 PDF ≤ 2MiB
+PASS · 浏览器复制结果与回执文本构建器完全一致
+PASS · 复制文本含回执号与 27 条事项
+PASS · 复制文本无私有/外站/内嵌泄漏
+PASS · V2 仍为 80 条
+PASS · V1→V2 仅 T2-13 一条事项指纹变化且为到席位置更正
+PASS · V2 仅发放给 T2，回执号 HB-...-T2-V2
+PASS · UI 调阅未经发放材料被拒
+PASS · API 对未发放回执办席返回 404 RECEIPT_NOT_FOUND
+PASS · Chrome 页面内跨组办席返回 403 TEAM_MISMATCH
+PASS · 接待台切到 T1 后调阅 T2 旧回执：跨组警示且办理禁用
+PASS · 旧回执核对：26 条仍有效、1 条到席位置已更正
+PASS · 核对结果定位 T2-13 旧→新位置且指向 V2 回执
+PASS · 记录旧回执核对所读材料响应体大小
+PASS · 旧回执一次性到席：新增 26、拦截更正 1（T2-13）
+PASS · 新回执办理：T2-13 新增 1，26 条已到席跳过，T2 共 27
+PASS · T1 回执一次性到席 27 条，累计 54
+PASS · T3 回执一次性到席 26 条，累计 80
+PASS · 重复使用 T1 回执：新增 0、27 条已到席、总数仍 80
+PASS · 再次使用旧 T2 回执：仍不重复计数且更正条继续拦截
+PASS · 台账页显示 80/80 到席
+PASS · 台账 API：80 条唯一到席依据、4 张回执
+PASS · 接待/回执/导入/到席 API 响应体无敏感特征
+PASS · 服务重启后数据仍在：80 到席 / 4 回执 / 审计事件留存
+PASS · 重启后旧回执仍可查实际领取版本(V1)与 27 条事项
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS · 全新 Chrome 会话重开工作台可查领取与到席依据（80/80）
+PASS · 重开后接待页可直接打开旧回执
+{
+  "pdfCount": 3,
+  "allUnder2MiB": true,
+  "allHeadersRepeated": true,
+  "allCjkReadable": true,
+  "allLeakClean": true
+}
+- 打印回执-T1-HB-20261209-T1-V1.pdf: 763653B, 4页, 表头跨页=True, 中文=True, 泄漏=[]
+- 打印回执-T2-HB-20261209-T2-V1.pdf: 748781B, 4页, 表头跨页=True, 中文=True, 泄漏=[]
+- 打印回执-T3-HB-20261209-T3-V1.pdf: 684717B, 4页, 表头跨页=True, 中文=True, 泄漏=[]
+PASS · 三份打印 PDF 均 ≤2MiB
+PASS · 三份 PDF 跨页重复列标题且可读
+PASS · 三份 PDF 无敏感内容泄漏
+
+===== 走查完成 =====
+检查 43 项，失败 0 项
+[run-demo] 完成。指标见 artifacts/metrics.json，运行日志见 logs/walkthrough-*.log
+DEMO_EXIT=0

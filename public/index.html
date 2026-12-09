@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>区图书馆 · 接待排班工作台（本机版）</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar no-print">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">图</div>
+        <div class="brand-text">
+          <h1>区图书馆 · 接待排班工作台</h1>
+          <p>部门日程导入 · 班组交班发放 · 回执核对 · 到席登记（本机离线可用）</p>
+        </div>
+      </div>
+      <nav class="role-tabs" aria-label="工作台视图">
+        <button type="button" class="tab" data-route="librarian">馆员工作台</button>
+        <button type="button" class="tab" data-route="reception">接待台</button>
+        <button type="button" class="tab" data-route="ledger">领取与到席台账</button>
+      </nav>
+      <div class="topmeta">
+        <span class="conn" id="conn-dot" title="本机服务状态"></span>
+        <span id="clock" class="clock"></span>
+      </div>
+    </header>
+
+    <main id="view" class="view"></main>
+
+    <footer class="app-footer no-print">
+      数据仅保存在本机 <code>data/workbench.json</code>，重开可查每次领取与到席依据；
+      外站去向、内嵌内容与馆员私有改稿备注不会进入接待阅读、打印 PDF 或复制文本。
+    </footer>
+  </div>
+
+  <div id="toast-host" class="toast-host no-print" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="/parser.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

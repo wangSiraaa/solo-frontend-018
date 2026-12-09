@@ -1,0 +1,153 @@
+{
+  "pdfCount": 3,
+  "allUnder2MiB": true,
+  "allHeadersRepeated": true,
+  "allCjkReadable": true,
+  "allLeakClean": true,
+  "pdfs": [
+    {
+      "file": "/workspace/artifacts/print/打印回执-T1-HB-20261209-T1-V1.pdf",
+      "name": "打印回执-T1-HB-20261209-T1-V1.pdf",
+      "bytes": 763653,
+      "pageCount": 4,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1453,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p1.png"
+        },
+        {
+          "page": 2,
+          "chars": 1584,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p2.png"
+        },
+        {
+          "page": 3,
+          "chars": 1594,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p3.png"
+        },
+        {
+          "page": 4,
+          "chars": 1176,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p4.png"
+        }
+      ],
+      "under2MiB": true,
+      "headerRepeatedEveryPage": true,
+      "cjkReadable": true,
+      "receiptCodesFound": [
+        "HB-20261209-T1-V1"
+      ],
+      "leakHits": [],
+      "leakClean": true
+    },
+    {
+      "file": "/workspace/artifacts/print/打印回执-T2-HB-20261209-T2-V1.pdf",
+      "name": "打印回执-T2-HB-20261209-T2-V1.pdf",
+      "bytes": 748781,
+      "pageCount": 4,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1433,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p1.png"
+        },
+        {
+          "page": 2,
+          "chars": 1565,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p2.png"
+        },
+        {
+          "page": 3,
+          "chars": 1546,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p3.png"
+        },
+        {
+          "page": 4,
+          "chars": 1136,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p4.png"
+        }
+      ],
+      "under2MiB": true,
+      "headerRepeatedEveryPage": true,
+      "cjkReadable": true,
+      "receiptCodesFound": [
+        "HB-20261209-T2-V1"
+      ],
+      "leakHits": [],
+      "leakClean": true
+    },
+    {
+      "file": "/workspace/artifacts/print/打印回执-T3-HB-20261209-T3-V1.pdf",
+      "name": "打印回执-T3-HB-20261209-T3-V1.pdf",
+      "bytes": 684717,
+      "pageCount": 4,
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1372,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p1.png"
+        },
+        {
+          "page": 2,
+          "chars": 1530,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p2.png"
+        },
+        {
+          "page": 3,
+          "chars": 1498,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p3.png"
+        },
+        {
+          "page": 4,
+          "chars": 920,
+          "headerCodeCol": true,
+          "headerVenueCol": true,
+          "headerTimeCol": true,
+          "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p4.png"
+        }
+      ],
+      "under2MiB": true,
+      "headerRepeatedEveryPage": true,
+      "cjkReadable": true,
+      "receiptCodesFound": [
+        "HB-20261209-T3-V1"
+      ],
+      "leakHits": [],
+      "leakClean": true
+    }
+  ]
+}

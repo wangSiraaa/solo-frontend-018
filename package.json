@@ -1,0 +1,17 @@
+{
+  "name": "library-handover-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "区图书馆本机日程导入、交班发放与到席登记工作台（含 Chrome 全流程走查）",
+  "scripts": {
+    "start": "node server.js",
+    "build-source": "node scripts/build-source.mjs",
+    "demo": "bash scripts/run-demo.sh",
+    "walkthrough": "node scripts/walkthrough.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

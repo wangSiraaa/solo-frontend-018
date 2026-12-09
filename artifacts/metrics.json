@@ -1,0 +1,3515 @@
+{
+  "startedAt": "2026-12-09T16:58:20.694Z",
+  "base": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "首次打开脚本响应体 ≤ 200 KiB",
+      "ok": true,
+      "detail": {
+        "firstLoadMs": 526,
+        "scriptResponses": [
+          {
+            "url": "/parser.js",
+            "status": 200,
+            "bytes": 12980,
+            "contentLength": 0
+          },
+          {
+            "url": "/app.js",
+            "status": 200,
+            "bytes": 40630,
+            "contentLength": 0
+          }
+        ],
+        "maxScriptBodyBytes": 40630,
+        "limitBytes": 204800,
+        "scriptLimitPass": true,
+        "totalScriptBytes": 53610
+      }
+    },
+    {
+      "name": "解析器: 相邻合并标题不产生事项且不串并",
+      "ok": true,
+      "detail": {
+        "itemCount": 3,
+        "codes": [
+          "X-1",
+          "Y-1",
+          "X-2"
+        ],
+        "bandsSkipped": 2,
+        "sameNameTwoCodes": 2,
+        "dateForSpannedRow": "2026-12-09",
+        "stationResolved": [
+          [
+            "X-1",
+            "同站 X1 文本"
+          ],
+          [
+            "Y-1",
+            "同站 Y1 文本"
+          ],
+          [
+            "X-2",
+            "同站 X2 文本"
+          ]
+        ],
+        "projectionLeakHits": [],
+        "receiptTextHasCode": true
+      }
+    },
+    {
+      "name": "解析器: 跨组同名按码区分为两条",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "解析器: 跨行日期映射到被合并覆盖的行",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "解析器: 同站说明锚点解析为正文",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "解析器: 接待投影不含私有/外站/内嵌特征",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "Chrome 导入 V1：识别 80 条 / 跳过 5 个合并标题行",
+      "ok": true,
+      "detail": {
+        "id": "VER-mxgdgq8z-c214c2",
+        "filename": "部门日程_2026-12-09_v1.html",
+        "itemCount": 80,
+        "bandTitlesSkipped": 5,
+        "sourceBytes": 95144,
+        "warnings": []
+      }
+    },
+    {
+      "name": "馆员可预览原稿且可见私有改稿备注",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "发放 T1 -> 回执 HB-20261209-T1-V1（27 条）",
+      "ok": true,
+      "detail": {
+        "teamId": "T1",
+        "code": "HB-20261209-T1-V1",
+        "duplicated": false,
+        "itemCount": 27,
+        "clickAt": 1796835516281,
+        "createdAt": "2026-12-09T16:58:36.320Z"
+      }
+    },
+    {
+      "name": "第 1 次打印 T1 PDF ≤ 2MiB",
+      "ok": true,
+      "detail": {
+        "teamId": "T1",
+        "code": "HB-20261209-T1-V1",
+        "file": "artifacts/print/打印回执-T1-HB-20261209-T1-V1.pdf",
+        "bytes": 763653,
+        "routeReadyMs": 39,
+        "distributionToPrintReadyMs": 204
+      }
+    },
+    {
+      "name": "发放 T2 -> 回执 HB-20261209-T2-V1（27 条）",
+      "ok": true,
+      "detail": {
+        "teamId": "T2",
+        "code": "HB-20261209-T2-V1",
+        "duplicated": false,
+        "itemCount": 27,
+        "clickAt": 1796835516546,
+        "createdAt": "2026-12-09T16:58:36.570Z"
+      }
+    },
+    {
+      "name": "第 2 次打印 T2 PDF ≤ 2MiB",
+      "ok": true,
+      "detail": {
+        "teamId": "T2",
+        "code": "HB-20261209-T2-V1",
+        "file": "artifacts/print/打印回执-T2-HB-20261209-T2-V1.pdf",
+        "bytes": 748781,
+        "routeReadyMs": 91,
+        "distributionToPrintReadyMs": 241
+      }
+    },
+    {
+      "name": "发放 T3 -> 回执 HB-20261209-T3-V1（26 条）",
+      "ok": true,
+      "detail": {
+        "teamId": "T3",
+        "code": "HB-20261209-T3-V1",
+        "duplicated": false,
+        "itemCount": 26,
+        "clickAt": 1796835516846,
+        "createdAt": "2026-12-09T16:58:36.870Z"
+      }
+    },
+    {
+      "name": "第 3 次打印 T3 PDF ≤ 2MiB",
+      "ok": true,
+      "detail": {
+        "teamId": "T3",
+        "code": "HB-20261209-T3-V1",
+        "file": "artifacts/print/打印回执-T3-HB-20261209-T3-V1.pdf",
+        "bytes": 684717,
+        "routeReadyMs": 30,
+        "distributionToPrintReadyMs": 178
+      }
+    },
+    {
+      "name": "浏览器复制结果与回执文本构建器完全一致",
+      "ok": true,
+      "detail": {
+        "clipboardLen": 6421,
+        "expectedLen": 6421
+      }
+    },
+    {
+      "name": "复制文本含回执号与 27 条事项",
+      "ok": true,
+      "detail": {
+        "file": "artifacts/copy/浏览器复制结果-接待一组-HB-20261209-T1-V1.txt",
+        "bytes": 16080,
+        "chars": 6421,
+        "matchesBuilder": true,
+        "leakHits": [],
+        "hasReceiptCode": true,
+        "itemLines": 27
+      }
+    },
+    {
+      "name": "复制文本无私有/外站/内嵌泄漏",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "V2 仍为 80 条",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "V1→V2 仅 T2-13 一条事项指纹变化且为到席位置更正",
+      "ok": true,
+      "detail": [
+        {
+          "code": "T2-13",
+          "name": "少儿科学小实验：火山喷发",
+          "venueFrom": "一层 少儿阅览区·科学实验角A",
+          "venueTo": "一层 多功能报告厅·实验操作区（器材组临时调整）"
+        }
+      ]
+    },
+    {
+      "name": "V2 仅发放给 T2，回执号 HB-...-T2-V2",
+      "ok": true,
+      "detail": "HB-20261209-T2-V2"
+    },
+    {
+      "name": "UI 调阅未经发放材料被拒",
+      "ok": true,
+      "detail": "无法调阅该材料：回执不存在或材料未经发放只有工作台已发放的回执号才能调阅与办理到席；另一班组的回执请到对应班组接待台办理。"
+    },
+    {
+      "name": "API 对未发放回执办席返回 404 RECEIPT_NOT_FOUND",
+      "ok": true,
+      "detail": {
+        "code": "RECEIPT_NOT_FOUND",
+        "message": "回执号无效：该材料未经工作台发放，不能办理到席"
+      }
+    },
+    {
+      "name": "Chrome 页面内跨组办席返回 403 TEAM_MISMATCH",
+      "ok": true,
+      "detail": {
+        "code": "TEAM_MISMATCH",
+        "message": "跨组办理被拒绝：回执 HB-20261209-T2-V1 属于接待二组，当前接待台为接待一组",
+        "receiptTeamId": "T2",
+        "receiptTeamName": "接待二组",
+        "currentTeamId": "T1"
+      }
+    },
+    {
+      "name": "接待台切到 T1 后调阅 T2 旧回执：跨组警示且办理禁用",
+      "ok": true,
+      "detail": {
+        "foreignText": "跨组材料：该回执属于 接待二组（少儿阅览区），当前接待台为 接待一组。可以查看回执身份，但不能在本组办理到席；请切换到对应班组，或使用本组回执。",
+        "foreignDisabled": true
+      }
+    },
+    {
+      "name": "旧回执核对：26 条仍有效、1 条到席位置已更正",
+      "ok": true,
+      "detail": {
+        "same": 26,
+        "changed": 1,
+        "missing": 0,
+        "arrived": 0
+      }
+    },
+    {
+      "name": "核对结果定位 T2-13 旧→新位置且指向 V2 回执",
+      "ok": true,
+      "detail": {
+        "t213": {
+          "code": "T2-13",
+          "teamId": "T2",
+          "name": "少儿科学小实验：火山喷发",
+          "timeLabel": "14:00–14:20",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "snapshotVenue": "一层 少儿阅览区·科学实验角A",
+          "currentVenue": "一层 多功能报告厅·实验操作区（器材组临时调整）",
+          "status": "changed",
+          "changes": {
+            "venue": {
+              "from": "一层 少儿阅览区·科学实验角A",
+              "to": "一层 多功能报告厅·实验操作区（器材组临时调整）"
+            }
+          },
+          "arrived": false,
+          "arrivalReceiptCode": null
+        },
+        "latest": "HB-20261209-T2-V2"
+      }
+    },
+    {
+      "name": "记录旧回执核对所读材料响应体大小",
+      "ok": true,
+      "detail": {
+        "verifyBytes": 104708
+      }
+    },
+    {
+      "name": "旧回执一次性到席：新增 26、拦截更正 1（T2-13）",
+      "ok": true,
+      "detail": {
+        "newly": 26,
+        "already": 0,
+        "blockedChanged": 1,
+        "blockedMissing": 0,
+        "totalArrived": 26,
+        "totalItems": 80
+      }
+    },
+    {
+      "name": "新回执办理：T2-13 新增 1，26 条已到席跳过，T2 共 27",
+      "ok": true,
+      "detail": {
+        "newly": 1,
+        "already": 26,
+        "blockedChanged": 0,
+        "blockedMissing": 0,
+        "totalArrived": 27,
+        "totalItems": 80
+      }
+    },
+    {
+      "name": "T1 回执一次性到席 27 条，累计 54",
+      "ok": true,
+      "detail": {
+        "newly": 27,
+        "already": 0,
+        "blockedChanged": 0,
+        "blockedMissing": 0,
+        "totalArrived": 54,
+        "totalItems": 80
+      }
+    },
+    {
+      "name": "T3 回执一次性到席 26 条，累计 80",
+      "ok": true,
+      "detail": {
+        "newly": 26,
+        "already": 0,
+        "blockedChanged": 0,
+        "blockedMissing": 0,
+        "totalArrived": 80,
+        "totalItems": 80
+      }
+    },
+    {
+      "name": "重复使用 T1 回执：新增 0、27 条已到席、总数仍 80",
+      "ok": true,
+      "detail": {
+        "newly": 0,
+        "already": 27,
+        "blockedChanged": 0,
+        "blockedMissing": 0,
+        "totalArrived": 80,
+        "totalItems": 80
+      }
+    },
+    {
+      "name": "再次使用旧 T2 回执：仍不重复计数且更正条继续拦截",
+      "ok": true,
+      "detail": {
+        "newly": 0,
+        "already": 26,
+        "blockedChanged": 1,
+        "blockedMissing": 0,
+        "totalArrived": 80,
+        "totalItems": 80
+      }
+    },
+    {
+      "name": "台账页显示 80/80 到席",
+      "ok": true,
+      "detail": "2\n导入版本\n4\n领取回执\n80/80\n已登记到席（去重事项）\n17\n审计事件（最近）"
+    },
+    {
+      "name": "台账 API：80 条唯一到席依据、4 张回执",
+      "ok": true,
+      "detail": {
+        "total": 80,
+        "dist": 4
+      }
+    },
+    {
+      "name": "接待/回执/导入/到席 API 响应体无敏感特征",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "服务重启后数据仍在：80 到席 / 4 回执 / 审计事件留存",
+      "ok": true,
+      "detail": {
+        "total": 80,
+        "events": 17
+      }
+    },
+    {
+      "name": "重启后旧回执仍可查实际领取版本(V1)与 27 条事项",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "全新 Chrome 会话重开工作台可查领取与到席依据（80/80）",
+      "ok": true,
+      "detail": "2\n导入版本\n4\n领取回执\n80/80\n已登记到席（去重事项）\n17\n审计事件（最近）"
+    },
+    {
+      "name": "重开后接待页可直接打开旧回执",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "三份打印 PDF 均 ≤2MiB",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "三份 PDF 跨页重复列标题且可读",
+      "ok": true,
+      "detail": [
+        {
+          "name": "打印回执-T1-HB-20261209-T1-V1.pdf",
+          "pages": 4,
+          "header": true
+        },
+        {
+          "name": "打印回执-T2-HB-20261209-T2-V1.pdf",
+          "pages": 4,
+          "header": true
+        },
+        {
+          "name": "打印回执-T3-HB-20261209-T3-V1.pdf",
+          "pages": 4,
+          "header": true
+        }
+      ]
+    },
+    {
+      "name": "三份 PDF 无敏感内容泄漏",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "failures": [],
+  "firstLoad": {
+    "firstLoadMs": 526,
+    "scriptResponses": [
+      {
+        "url": "/parser.js",
+        "status": 200,
+        "bytes": 12980,
+        "contentLength": 0
+      },
+      {
+        "url": "/app.js",
+        "status": 200,
+        "bytes": 40630,
+        "contentLength": 0
+      }
+    ],
+    "maxScriptBodyBytes": 40630,
+    "limitBytes": 204800,
+    "scriptLimitPass": true,
+    "totalScriptBytes": 53610
+  },
+  "parserSelfTest": {
+    "itemCount": 3,
+    "codes": [
+      "X-1",
+      "Y-1",
+      "X-2"
+    ],
+    "bandsSkipped": 2,
+    "sameNameTwoCodes": 2,
+    "dateForSpannedRow": "2026-12-09",
+    "stationResolved": [
+      [
+        "X-1",
+        "同站 X1 文本"
+      ],
+      [
+        "Y-1",
+        "同站 Y1 文本"
+      ],
+      [
+        "X-2",
+        "同站 X2 文本"
+      ]
+    ],
+    "projectionLeakHits": [],
+    "receiptTextHasCode": true
+  },
+  "importV1": {
+    "id": "VER-mxgdgq8z-c214c2",
+    "filename": "部门日程_2026-12-09_v1.html",
+    "itemCount": 80,
+    "bandTitlesSkipped": 5,
+    "sourceBytes": 95144,
+    "warnings": []
+  },
+  "distributionsV1": [
+    {
+      "teamId": "T1",
+      "code": "HB-20261209-T1-V1",
+      "duplicated": false,
+      "itemCount": 27,
+      "clickAt": 1796835516281,
+      "createdAt": "2026-12-09T16:58:36.320Z"
+    },
+    {
+      "teamId": "T2",
+      "code": "HB-20261209-T2-V1",
+      "duplicated": false,
+      "itemCount": 27,
+      "clickAt": 1796835516546,
+      "createdAt": "2026-12-09T16:58:36.570Z"
+    },
+    {
+      "teamId": "T3",
+      "code": "HB-20261209-T3-V1",
+      "duplicated": false,
+      "itemCount": 26,
+      "clickAt": 1796835516846,
+      "createdAt": "2026-12-09T16:58:36.870Z"
+    }
+  ],
+  "prints": [
+    {
+      "teamId": "T1",
+      "code": "HB-20261209-T1-V1",
+      "file": "artifacts/print/打印回执-T1-HB-20261209-T1-V1.pdf",
+      "bytes": 763653,
+      "routeReadyMs": 39,
+      "distributionToPrintReadyMs": 204
+    },
+    {
+      "teamId": "T2",
+      "code": "HB-20261209-T2-V1",
+      "file": "artifacts/print/打印回执-T2-HB-20261209-T2-V1.pdf",
+      "bytes": 748781,
+      "routeReadyMs": 91,
+      "distributionToPrintReadyMs": 241
+    },
+    {
+      "teamId": "T3",
+      "code": "HB-20261209-T3-V1",
+      "file": "artifacts/print/打印回执-T3-HB-20261209-T3-V1.pdf",
+      "bytes": 684717,
+      "routeReadyMs": 30,
+      "distributionToPrintReadyMs": 178
+    }
+  ],
+  "timing": {
+    "distributionToPrintReadyMs": {
+      "T1": 204,
+      "T2": 241,
+      "T3": 178
+    },
+    "printRouteRenderMs": {
+      "T1": 39,
+      "T2": 91,
+      "T3": 30
+    }
+  },
+  "copy": {
+    "file": "artifacts/copy/浏览器复制结果-接待一组-HB-20261209-T1-V1.txt",
+    "bytes": 16080,
+    "chars": 6421,
+    "matchesBuilder": true,
+    "leakHits": [],
+    "hasReceiptCode": true,
+    "itemLines": 27
+  },
+  "importV2": {
+    "id": "VER-mxgdh37d-38ae78",
+    "filename": "部门日程_2026-12-09_v2_更正T2-13.html",
+    "itemCount": 80,
+    "sourceBytes": 95173,
+    "diffs": [
+      {
+        "code": "T2-13",
+        "name": "少儿科学小实验：火山喷发",
+        "venueFrom": "一层 少儿阅览区·科学实验角A",
+        "venueTo": "一层 多功能报告厅·实验操作区（器材组临时调整）"
+      }
+    ]
+  },
+  "distributionV2": {
+    "code": "HB-20261209-T2-V2",
+    "clickAt": 1796835518347,
+    "itemCount": 27
+  },
+  "oldReceiptVerify": {
+    "code": "HB-20261209-T2-V1",
+    "responseBytes": 104708,
+    "summary": {
+      "same": 26,
+      "changed": 1,
+      "missing": 0,
+      "arrived": 0
+    },
+    "latestReceiptCode": "HB-20261209-T2-V2"
+  },
+  "arrivalT2Old": {
+    "ok": true,
+    "receiptCode": "HB-20261209-T2-V1",
+    "teamId": "T2",
+    "newlyArrived": [
+      {
+        "code": "T2-01",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿部开馆准备与绘本架整理（服务席位）",
+        "venueAtArrival": "一层 少儿阅览室·服务台",
+        "timeLabel": "09:00–09:20",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-02",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“晨光故事屋”：童话故事讲读",
+        "venueAtArrival": "一层 少儿阅览室·故事屋",
+        "timeLabel": "09:25–09:45",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-03",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿办证与读者证咨询",
+        "venueAtArrival": "一层 少儿服务台·办证窗口",
+        "timeLabel": "09:50–10:10",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-04",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "玩具图书馆开放值守",
+        "venueAtArrival": "一层 少儿阅览区·玩具图书馆",
+        "timeLabel": "10:15–10:35",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-05",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "亲子绘本共读：《好饿的毛毛虫》",
+        "venueAtArrival": "一层 少儿阅览室·绘本角①",
+        "timeLabel": "10:40–11:00",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-06",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“小小管理员”职业体验（第一场）",
+        "venueAtArrival": "一层 少儿阅览室·全区域",
+        "timeLabel": "11:05–11:25",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-07",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿阅读指导：分级阅读咨询",
+        "venueAtArrival": "一层 少儿服务台·阅读指导席",
+        "timeLabel": "11:30–11:50",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-08",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "亲子室午间值守与安全巡视",
+        "venueAtArrival": "一层 亲子活动室",
+        "timeLabel": "11:55–12:15",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-09",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“馆员带你逛书架”导览服务",
+        "venueAtArrival": "一层 少儿阅览室·书架导览路线（起点：少儿服务台）",
+        "timeLabel": "12:20–12:40",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-10",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "午间动画赏析：《国漫经典》",
+        "venueAtArrival": "一层 少儿视听室",
+        "timeLabel": "12:45–13:05",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-11",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“绘本剧场”道具排练协助",
+        "venueAtArrival": "一层 亲子活动室·小舞台",
+        "timeLabel": "13:10–13:30",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-12",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿借还高峰协助",
+        "venueAtArrival": "一层 少儿服务台·借还机",
+        "timeLabel": "13:35–13:55",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-14",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“小小管理员”职业体验（第二场）",
+        "venueAtArrival": "一层 少儿阅览室·全区域",
+        "timeLabel": "14:25–14:45",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-15",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿手工：节气折纸（冬至）",
+        "venueAtArrival": "一层 亲子活动室·手工桌",
+        "timeLabel": "14:50–15:10",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-16",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "亲子阅读沙龙：如何陪孩子读绘本",
+        "venueAtArrival": "一层 亲子活动室·围坐区",
+        "timeLabel": "15:15–15:35",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-17",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿数字资源体验：动画绘本数据库",
+        "venueAtArrival": "一层 少儿阅览区·少儿数字角",
+        "timeLabel": "15:40–16:00",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-18",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“故事接力”集体共读",
+        "venueAtArrival": "一层 少儿阅览室·绘本角②",
+        "timeLabel": "16:05–16:25",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-19",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "绘本展示架更新与推荐",
+        "venueAtArrival": "一层 少儿阅览室·新书展示架",
+        "timeLabel": "16:30–16:50",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-20",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "放学时段少儿人流疏导",
+        "venueAtArrival": "一层 少儿阅览室入口",
+        "timeLabel": "16:55–17:15",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-21",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“晚安故事”录制协助",
+        "venueAtArrival": "一层 少儿视听室·录音角",
+        "timeLabel": "17:20–17:40",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-22",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿区闭架整理与安全检查",
+        "venueAtArrival": "一层 少儿阅览室/亲子室/玩具馆",
+        "timeLabel": "17:45–18:05",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-23",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "晚间亲子借阅接待",
+        "venueAtArrival": "一层 少儿服务台",
+        "timeLabel": "18:10–18:30",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-24",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "“晚安故事屋”晚间讲读",
+        "venueAtArrival": "一层 少儿阅览室·故事屋",
+        "timeLabel": "18:35–18:55",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-25",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "亲子手作：新年挂饰（预热）",
+        "venueAtArrival": "一层 亲子活动室·手工桌",
+        "timeLabel": "19:00–19:20",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-26",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿区夜间清点与交接",
+        "venueAtArrival": "一层 少儿服务台·交接点",
+        "timeLabel": "19:25–19:45",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T2-27",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿部晚间闭馆引导",
+        "venueAtArrival": "一层 少儿阅览室各出口",
+        "timeLabel": "19:50–20:10",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.237Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V1",
+        "receiptId": "RCP-7ccbb9d64a4f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      }
+    ],
+    "alreadyArrived": [],
+    "blockedChanged": [
+      {
+        "code": "T2-13",
+        "name": "少儿科学小实验：火山喷发",
+        "oldVenue": "一层 少儿阅览区·科学实验角A",
+        "newVenue": "一层 多功能报告厅·实验操作区（器材组临时调整）",
+        "changes": {
+          "venue": {
+            "from": "一层 少儿阅览区·科学实验角A",
+            "to": "一层 多功能报告厅·实验操作区（器材组临时调整）"
+          }
+        },
+        "latestReceiptCode": "HB-20261209-T2-V2"
+      }
+    ],
+    "blockedMissing": [],
+    "counts": {
+      "newly": 26,
+      "already": 0,
+      "blockedChanged": 1,
+      "blockedMissing": 0,
+      "totalArrived": 26,
+      "totalItems": 80
+    }
+  },
+  "arrivalT2New": {
+    "ok": true,
+    "receiptCode": "HB-20261209-T2-V2",
+    "teamId": "T2",
+    "newlyArrived": [
+      {
+        "code": "T2-13",
+        "teamId": "T2",
+        "teamName": "接待二组",
+        "name": "少儿科学小实验：火山喷发",
+        "venueAtArrival": "一层 多功能报告厅·实验操作区（器材组临时调整）",
+        "timeLabel": "14:00–14:20",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.521Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T2-V2",
+        "receiptId": "RCP-548ab0064587",
+        "versionSeq": 2,
+        "operator": "接待值班台"
+      }
+    ],
+    "alreadyArrived": [
+      {
+        "code": "T2-01",
+        "arrival": {
+          "code": "T2-01",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿部开馆准备与绘本架整理（服务席位）",
+          "venueAtArrival": "一层 少儿阅览室·服务台",
+          "timeLabel": "09:00–09:20",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-02",
+        "arrival": {
+          "code": "T2-02",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“晨光故事屋”：童话故事讲读",
+          "venueAtArrival": "一层 少儿阅览室·故事屋",
+          "timeLabel": "09:25–09:45",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-03",
+        "arrival": {
+          "code": "T2-03",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿办证与读者证咨询",
+          "venueAtArrival": "一层 少儿服务台·办证窗口",
+          "timeLabel": "09:50–10:10",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-04",
+        "arrival": {
+          "code": "T2-04",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "玩具图书馆开放值守",
+          "venueAtArrival": "一层 少儿阅览区·玩具图书馆",
+          "timeLabel": "10:15–10:35",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-05",
+        "arrival": {
+          "code": "T2-05",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子绘本共读：《好饿的毛毛虫》",
+          "venueAtArrival": "一层 少儿阅览室·绘本角①",
+          "timeLabel": "10:40–11:00",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-06",
+        "arrival": {
+          "code": "T2-06",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“小小管理员”职业体验（第一场）",
+          "venueAtArrival": "一层 少儿阅览室·全区域",
+          "timeLabel": "11:05–11:25",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-07",
+        "arrival": {
+          "code": "T2-07",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿阅读指导：分级阅读咨询",
+          "venueAtArrival": "一层 少儿服务台·阅读指导席",
+          "timeLabel": "11:30–11:50",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-08",
+        "arrival": {
+          "code": "T2-08",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子室午间值守与安全巡视",
+          "venueAtArrival": "一层 亲子活动室",
+          "timeLabel": "11:55–12:15",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-09",
+        "arrival": {
+          "code": "T2-09",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“馆员带你逛书架”导览服务",
+          "venueAtArrival": "一层 少儿阅览室·书架导览路线（起点：少儿服务台）",
+          "timeLabel": "12:20–12:40",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-10",
+        "arrival": {
+          "code": "T2-10",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "午间动画赏析：《国漫经典》",
+          "venueAtArrival": "一层 少儿视听室",
+          "timeLabel": "12:45–13:05",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-11",
+        "arrival": {
+          "code": "T2-11",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“绘本剧场”道具排练协助",
+          "venueAtArrival": "一层 亲子活动室·小舞台",
+          "timeLabel": "13:10–13:30",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-12",
+        "arrival": {
+          "code": "T2-12",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿借还高峰协助",
+          "venueAtArrival": "一层 少儿服务台·借还机",
+          "timeLabel": "13:35–13:55",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-14",
+        "arrival": {
+          "code": "T2-14",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“小小管理员”职业体验（第二场）",
+          "venueAtArrival": "一层 少儿阅览室·全区域",
+          "timeLabel": "14:25–14:45",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-15",
+        "arrival": {
+          "code": "T2-15",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿手工：节气折纸（冬至）",
+          "venueAtArrival": "一层 亲子活动室·手工桌",
+          "timeLabel": "14:50–15:10",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-16",
+        "arrival": {
+          "code": "T2-16",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子阅读沙龙：如何陪孩子读绘本",
+          "venueAtArrival": "一层 亲子活动室·围坐区",
+          "timeLabel": "15:15–15:35",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-17",
+        "arrival": {
+          "code": "T2-17",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿数字资源体验：动画绘本数据库",
+          "venueAtArrival": "一层 少儿阅览区·少儿数字角",
+          "timeLabel": "15:40–16:00",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-18",
+        "arrival": {
+          "code": "T2-18",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“故事接力”集体共读",
+          "venueAtArrival": "一层 少儿阅览室·绘本角②",
+          "timeLabel": "16:05–16:25",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-19",
+        "arrival": {
+          "code": "T2-19",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "绘本展示架更新与推荐",
+          "venueAtArrival": "一层 少儿阅览室·新书展示架",
+          "timeLabel": "16:30–16:50",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-20",
+        "arrival": {
+          "code": "T2-20",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "放学时段少儿人流疏导",
+          "venueAtArrival": "一层 少儿阅览室入口",
+          "timeLabel": "16:55–17:15",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-21",
+        "arrival": {
+          "code": "T2-21",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“晚安故事”录制协助",
+          "venueAtArrival": "一层 少儿视听室·录音角",
+          "timeLabel": "17:20–17:40",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-22",
+        "arrival": {
+          "code": "T2-22",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿区闭架整理与安全检查",
+          "venueAtArrival": "一层 少儿阅览室/亲子室/玩具馆",
+          "timeLabel": "17:45–18:05",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-23",
+        "arrival": {
+          "code": "T2-23",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "晚间亲子借阅接待",
+          "venueAtArrival": "一层 少儿服务台",
+          "timeLabel": "18:10–18:30",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-24",
+        "arrival": {
+          "code": "T2-24",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“晚安故事屋”晚间讲读",
+          "venueAtArrival": "一层 少儿阅览室·故事屋",
+          "timeLabel": "18:35–18:55",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-25",
+        "arrival": {
+          "code": "T2-25",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子手作：新年挂饰（预热）",
+          "venueAtArrival": "一层 亲子活动室·手工桌",
+          "timeLabel": "19:00–19:20",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-26",
+        "arrival": {
+          "code": "T2-26",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿区夜间清点与交接",
+          "venueAtArrival": "一层 少儿服务台·交接点",
+          "timeLabel": "19:25–19:45",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-27",
+        "arrival": {
+          "code": "T2-27",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿部晚间闭馆引导",
+          "venueAtArrival": "一层 少儿阅览室各出口",
+          "timeLabel": "19:50–20:10",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      }
+    ],
+    "blockedChanged": [],
+    "blockedMissing": [],
+    "counts": {
+      "newly": 1,
+      "already": 26,
+      "blockedChanged": 0,
+      "blockedMissing": 0,
+      "totalArrived": 27,
+      "totalItems": 80
+    }
+  },
+  "arrivalT1": {
+    "ok": true,
+    "receiptCode": "HB-20261209-T1-V1",
+    "teamId": "T1",
+    "newlyArrived": [
+      {
+        "code": "T1-01",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "开馆迎宾与东门咨询值守（服务席位）",
+        "venueAtArrival": "一层 东门入口·迎宾咨询台",
+        "timeLabel": "09:00–09:20",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-02",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“阅读点亮清晨”晨读带领",
+        "venueAtArrival": "一层 东门大厅·阅读长廊",
+        "timeLabel": "09:25–09:45",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-03",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "亲子绘本共读：《好饿的毛毛虫》",
+        "venueAtArrival": "一层 东门大厅·亲子候读角",
+        "timeLabel": "09:50–10:10",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-04",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "无障碍服务协助（轮椅/助行器借用）",
+        "venueAtArrival": "一层 总服务台·无障碍服务席",
+        "timeLabel": "10:15–10:35",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-05",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "展览导览：“城市记忆”老照片展",
+        "venueAtArrival": "一层 展览厅·A展区",
+        "timeLabel": "10:40–11:00",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-06",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "自助借还设备巡检与协助",
+        "venueAtArrival": "一层 自助借还区·1–4号机",
+        "timeLabel": "11:05–11:25",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-07",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“图书义诊”：破损图书修补体验",
+        "venueAtArrival": "一层 展览厅侧·手工修补桌",
+        "timeLabel": "11:30–11:50",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-08",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "午间咨询台值守与活动预告",
+        "venueAtArrival": "一层 总服务台·1号窗口",
+        "timeLabel": "11:55–12:15",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-09",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "午间书香电影展映（动画短片）",
+        "venueAtArrival": "一层 报告厅·放映厅",
+        "timeLabel": "12:20–12:40",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-10",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "休息区饮水与便民服务巡检",
+        "venueAtArrival": "一层 读者休息区·饮水点",
+        "timeLabel": "12:45–13:05",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-11",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“打卡图书馆”集章活动",
+        "venueAtArrival": "一层 东门大厅·集章台",
+        "timeLabel": "13:10–13:30",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-12",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "团体接待：区实验小学参观团",
+        "venueAtArrival": "一层 东门大厅集合→展览厅",
+        "timeLabel": "13:35–13:55",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-13",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "讲座签到与座位引导",
+        "venueAtArrival": "一层 报告厅·签到处",
+        "timeLabel": "14:00–14:20",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-14",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“养老阅读”数字适老化协助",
+        "venueAtArrival": "一层 总服务台·适老服务席",
+        "timeLabel": "14:25–14:45",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-15",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "讲座：《城市书房的十年》",
+        "venueAtArrival": "一层 报告厅·主会场",
+        "timeLabel": "14:50–15:10",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-16",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "数字资源体验课：数据库检索入门",
+        "venueAtArrival": "一层 自助借还区旁·数字体验席",
+        "timeLabel": "15:15–15:35",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-17",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "读者意见征集与满意度回访",
+        "venueAtArrival": "一层 总服务台·回访席",
+        "timeLabel": "15:40–16:00",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-18",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“非遗手作”：剪纸体验（第一场）",
+        "venueAtArrival": "一层 展览厅侧·非遗工坊",
+        "timeLabel": "16:05–16:25",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-19",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "非遗手作：剪纸体验（第二场）",
+        "venueAtArrival": "一层 展览厅侧·非遗工坊",
+        "timeLabel": "16:30–16:50",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-20",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "傍晚借还高峰疏导",
+        "venueAtArrival": "一层 自助借还区与总服务台",
+        "timeLabel": "16:55–17:15",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-21",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“下班顺路读”快闪推荐",
+        "venueAtArrival": "一层 东门大厅·推荐展架",
+        "timeLabel": "17:20–17:40",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-22",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "闭馆前安全巡查（一层）",
+        "venueAtArrival": "一层 大厅/展览厅/报告厅",
+        "timeLabel": "17:45–18:05",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-23",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "夜间读者入馆引导（东门）",
+        "venueAtArrival": "一层 东门·夜间通道",
+        "timeLabel": "18:10–18:30",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-24",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "“夜间读书会”签到",
+        "venueAtArrival": "一层 东门大厅·夜间签到台",
+        "timeLabel": "18:35–18:55",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-25",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "夜间读书会：《夜晚的潜水艇》共读",
+        "venueAtArrival": "一层 报告厅·小型研讨室",
+        "timeLabel": "19:00–19:20",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-26",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "夜间便民服务：打印复印协助",
+        "venueAtArrival": "一层 总服务台·打印席",
+        "timeLabel": "19:25–19:45",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T1-27",
+        "teamId": "T1",
+        "teamName": "接待一组",
+        "name": "当日接待台账汇总与交接",
+        "venueAtArrival": "一层 总服务台·接待班组交接点",
+        "timeLabel": "19:50–20:10",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:39.739Z",
+        "arrivedAtText": "2026-12-09 16:58:39",
+        "receiptCode": "HB-20261209-T1-V1",
+        "receiptId": "RCP-9b599597225f",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      }
+    ],
+    "alreadyArrived": [],
+    "blockedChanged": [],
+    "blockedMissing": [],
+    "counts": {
+      "newly": 27,
+      "already": 0,
+      "blockedChanged": 0,
+      "blockedMissing": 0,
+      "totalArrived": 54,
+      "totalItems": 80
+    }
+  },
+  "arrivalT3": {
+    "ok": true,
+    "receiptCode": "HB-20261209-T3-V1",
+    "teamId": "T3",
+    "newlyArrived": [
+      {
+        "code": "T3-01",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "二层综合区开馆值守（服务席位）",
+        "venueAtArrival": "二层 综合阅览区·咨询台",
+        "timeLabel": "09:00–09:20",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-02",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "报刊新刊上架与导读",
+        "venueAtArrival": "二层 报刊阅览室·新刊架",
+        "timeLabel": "09:25–09:45",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-03",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "中老年读报会",
+        "venueAtArrival": "二层 报刊阅览室·读报角",
+        "timeLabel": "09:50–10:10",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-04",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "地方文献查阅协助",
+        "venueAtArrival": "二层 地方文献室·查阅席",
+        "timeLabel": "10:15–10:35",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-05",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "图书检索（OPAC）一对一辅导",
+        "venueAtArrival": "二层 综合阅览区·检索机1–3号",
+        "timeLabel": "10:40–11:00",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-06",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "“书架寻宝”找书服务",
+        "venueAtArrival": "二层 综合阅览区·分类书架",
+        "timeLabel": "11:05–11:25",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-07",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "午间自习区秩序维护",
+        "venueAtArrival": "二层 综合自习区",
+        "timeLabel": "11:55–12:15",
+        "sectionTitle": "上午板块 · 少儿与亲子",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-08",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "电子阅览室开放与机位检查",
+        "venueAtArrival": "二层 电子阅览室·前台",
+        "timeLabel": "12:20–12:40",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-09",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "数据库远程访问指导",
+        "venueAtArrival": "二层 电子阅览室·辅导位",
+        "timeLabel": "12:45–13:05",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-10",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "“馆员带你逛书架”导览服务",
+        "venueAtArrival": "二层 综合阅览区·分类书架导览线（起点：二层咨询台）",
+        "timeLabel": "13:10–13:30",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-11",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "公文写作资料检索咨询",
+        "venueAtArrival": "二层 综合阅览区·咨询台",
+        "timeLabel": "13:35–13:55",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-12",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "培训室设备调试（活动前）",
+        "venueAtArrival": "二层 多功能培训室",
+        "timeLabel": "14:00–14:20",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-13",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "技能培训：手机摄影与修图",
+        "venueAtArrival": "二层 多功能培训室",
+        "timeLabel": "14:25–14:45",
+        "sectionTitle": "午间衔接 · 借阅与服务席位",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-14",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "期刊论文下载辅导",
+        "venueAtArrival": "二层 电子阅览室·辅导位",
+        "timeLabel": "14:50–15:10",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-15",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "政务信息公开查阅服务",
+        "venueAtArrival": "二层 地方文献室·政务公开角",
+        "timeLabel": "15:15–15:35",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-16",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "数字资源体验课：数据库检索入门",
+        "venueAtArrival": "二层 电子阅览室·培训机位B区",
+        "timeLabel": "15:40–16:00",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-17",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "英语角：读书片段朗读",
+        "venueAtArrival": "二层 综合阅览区·交流角",
+        "timeLabel": "16:05–16:25",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-18",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "考研考公自习保障巡查",
+        "venueAtArrival": "二层 综合自习区",
+        "timeLabel": "16:30–16:50",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-19",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "新书推荐展（成人文学）",
+        "venueAtArrival": "二层 综合阅览区·新书展架",
+        "timeLabel": "16:55–17:15",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-20",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "读者荐购处理与登记",
+        "venueAtArrival": "二层 咨询台·荐购席",
+        "timeLabel": "17:20–17:40",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-21",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "二层区域安全巡查（傍晚）",
+        "venueAtArrival": "二层 阅览区/电子室/培训室",
+        "timeLabel": "17:45–18:05",
+        "sectionTitle": "下午板块 · 青少年与数字资源",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-22",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "夜间自习区开放值守",
+        "venueAtArrival": "二层 综合自习区·值班位",
+        "timeLabel": "18:10–18:30",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-23",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "夜间讲座：人工智能与日常生活",
+        "venueAtArrival": "二层 多功能培训室",
+        "timeLabel": "18:35–18:55",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-24",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "夜间讲座答疑与资料发放",
+        "venueAtArrival": "二层 多功能培训室",
+        "timeLabel": "19:00–19:20",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-25",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "电子资源夜间咨询",
+        "venueAtArrival": "二层 电子阅览室·值班机",
+        "timeLabel": "19:25–19:45",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      },
+      {
+        "code": "T3-26",
+        "teamId": "T3",
+        "teamName": "接待三组",
+        "name": "二层闭馆清点与交班",
+        "venueAtArrival": "二层 咨询台·交接点",
+        "timeLabel": "19:50–20:10",
+        "sectionTitle": "晚间板块 · 全民阅读与推广",
+        "arrivedAt": "2026-12-09T16:58:40.103Z",
+        "arrivedAtText": "2026-12-09 16:58:40",
+        "receiptCode": "HB-20261209-T3-V1",
+        "receiptId": "RCP-c249a5f830c6",
+        "versionSeq": 1,
+        "operator": "接待值班台"
+      }
+    ],
+    "alreadyArrived": [],
+    "blockedChanged": [],
+    "blockedMissing": [],
+    "counts": {
+      "newly": 26,
+      "already": 0,
+      "blockedChanged": 0,
+      "blockedMissing": 0,
+      "totalArrived": 80,
+      "totalItems": 80
+    }
+  },
+  "reuseT1": {
+    "ok": true,
+    "receiptCode": "HB-20261209-T1-V1",
+    "teamId": "T1",
+    "newlyArrived": [],
+    "alreadyArrived": [
+      {
+        "code": "T1-01",
+        "arrival": {
+          "code": "T1-01",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "开馆迎宾与东门咨询值守（服务席位）",
+          "venueAtArrival": "一层 东门入口·迎宾咨询台",
+          "timeLabel": "09:00–09:20",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-02",
+        "arrival": {
+          "code": "T1-02",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“阅读点亮清晨”晨读带领",
+          "venueAtArrival": "一层 东门大厅·阅读长廊",
+          "timeLabel": "09:25–09:45",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-03",
+        "arrival": {
+          "code": "T1-03",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "亲子绘本共读：《好饿的毛毛虫》",
+          "venueAtArrival": "一层 东门大厅·亲子候读角",
+          "timeLabel": "09:50–10:10",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-04",
+        "arrival": {
+          "code": "T1-04",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "无障碍服务协助（轮椅/助行器借用）",
+          "venueAtArrival": "一层 总服务台·无障碍服务席",
+          "timeLabel": "10:15–10:35",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-05",
+        "arrival": {
+          "code": "T1-05",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "展览导览：“城市记忆”老照片展",
+          "venueAtArrival": "一层 展览厅·A展区",
+          "timeLabel": "10:40–11:00",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-06",
+        "arrival": {
+          "code": "T1-06",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "自助借还设备巡检与协助",
+          "venueAtArrival": "一层 自助借还区·1–4号机",
+          "timeLabel": "11:05–11:25",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-07",
+        "arrival": {
+          "code": "T1-07",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“图书义诊”：破损图书修补体验",
+          "venueAtArrival": "一层 展览厅侧·手工修补桌",
+          "timeLabel": "11:30–11:50",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-08",
+        "arrival": {
+          "code": "T1-08",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "午间咨询台值守与活动预告",
+          "venueAtArrival": "一层 总服务台·1号窗口",
+          "timeLabel": "11:55–12:15",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-09",
+        "arrival": {
+          "code": "T1-09",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "午间书香电影展映（动画短片）",
+          "venueAtArrival": "一层 报告厅·放映厅",
+          "timeLabel": "12:20–12:40",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-10",
+        "arrival": {
+          "code": "T1-10",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "休息区饮水与便民服务巡检",
+          "venueAtArrival": "一层 读者休息区·饮水点",
+          "timeLabel": "12:45–13:05",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-11",
+        "arrival": {
+          "code": "T1-11",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“打卡图书馆”集章活动",
+          "venueAtArrival": "一层 东门大厅·集章台",
+          "timeLabel": "13:10–13:30",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-12",
+        "arrival": {
+          "code": "T1-12",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "团体接待：区实验小学参观团",
+          "venueAtArrival": "一层 东门大厅集合→展览厅",
+          "timeLabel": "13:35–13:55",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-13",
+        "arrival": {
+          "code": "T1-13",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "讲座签到与座位引导",
+          "venueAtArrival": "一层 报告厅·签到处",
+          "timeLabel": "14:00–14:20",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-14",
+        "arrival": {
+          "code": "T1-14",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“养老阅读”数字适老化协助",
+          "venueAtArrival": "一层 总服务台·适老服务席",
+          "timeLabel": "14:25–14:45",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-15",
+        "arrival": {
+          "code": "T1-15",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "讲座：《城市书房的十年》",
+          "venueAtArrival": "一层 报告厅·主会场",
+          "timeLabel": "14:50–15:10",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-16",
+        "arrival": {
+          "code": "T1-16",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "数字资源体验课：数据库检索入门",
+          "venueAtArrival": "一层 自助借还区旁·数字体验席",
+          "timeLabel": "15:15–15:35",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-17",
+        "arrival": {
+          "code": "T1-17",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "读者意见征集与满意度回访",
+          "venueAtArrival": "一层 总服务台·回访席",
+          "timeLabel": "15:40–16:00",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-18",
+        "arrival": {
+          "code": "T1-18",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“非遗手作”：剪纸体验（第一场）",
+          "venueAtArrival": "一层 展览厅侧·非遗工坊",
+          "timeLabel": "16:05–16:25",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-19",
+        "arrival": {
+          "code": "T1-19",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "非遗手作：剪纸体验（第二场）",
+          "venueAtArrival": "一层 展览厅侧·非遗工坊",
+          "timeLabel": "16:30–16:50",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-20",
+        "arrival": {
+          "code": "T1-20",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "傍晚借还高峰疏导",
+          "venueAtArrival": "一层 自助借还区与总服务台",
+          "timeLabel": "16:55–17:15",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-21",
+        "arrival": {
+          "code": "T1-21",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“下班顺路读”快闪推荐",
+          "venueAtArrival": "一层 东门大厅·推荐展架",
+          "timeLabel": "17:20–17:40",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-22",
+        "arrival": {
+          "code": "T1-22",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "闭馆前安全巡查（一层）",
+          "venueAtArrival": "一层 大厅/展览厅/报告厅",
+          "timeLabel": "17:45–18:05",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-23",
+        "arrival": {
+          "code": "T1-23",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "夜间读者入馆引导（东门）",
+          "venueAtArrival": "一层 东门·夜间通道",
+          "timeLabel": "18:10–18:30",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-24",
+        "arrival": {
+          "code": "T1-24",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "“夜间读书会”签到",
+          "venueAtArrival": "一层 东门大厅·夜间签到台",
+          "timeLabel": "18:35–18:55",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-25",
+        "arrival": {
+          "code": "T1-25",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "夜间读书会：《夜晚的潜水艇》共读",
+          "venueAtArrival": "一层 报告厅·小型研讨室",
+          "timeLabel": "19:00–19:20",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-26",
+        "arrival": {
+          "code": "T1-26",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "夜间便民服务：打印复印协助",
+          "venueAtArrival": "一层 总服务台·打印席",
+          "timeLabel": "19:25–19:45",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T1-27",
+        "arrival": {
+          "code": "T1-27",
+          "teamId": "T1",
+          "teamName": "接待一组",
+          "name": "当日接待台账汇总与交接",
+          "venueAtArrival": "一层 总服务台·接待班组交接点",
+          "timeLabel": "19:50–20:10",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.739Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T1-V1",
+          "receiptId": "RCP-9b599597225f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      }
+    ],
+    "blockedChanged": [],
+    "blockedMissing": [],
+    "counts": {
+      "newly": 0,
+      "already": 27,
+      "blockedChanged": 0,
+      "blockedMissing": 0,
+      "totalArrived": 80,
+      "totalItems": 80
+    }
+  },
+  "reuseT2Old": {
+    "ok": true,
+    "receiptCode": "HB-20261209-T2-V1",
+    "teamId": "T2",
+    "newlyArrived": [],
+    "alreadyArrived": [
+      {
+        "code": "T2-01",
+        "arrival": {
+          "code": "T2-01",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿部开馆准备与绘本架整理（服务席位）",
+          "venueAtArrival": "一层 少儿阅览室·服务台",
+          "timeLabel": "09:00–09:20",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-02",
+        "arrival": {
+          "code": "T2-02",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“晨光故事屋”：童话故事讲读",
+          "venueAtArrival": "一层 少儿阅览室·故事屋",
+          "timeLabel": "09:25–09:45",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-03",
+        "arrival": {
+          "code": "T2-03",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿办证与读者证咨询",
+          "venueAtArrival": "一层 少儿服务台·办证窗口",
+          "timeLabel": "09:50–10:10",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-04",
+        "arrival": {
+          "code": "T2-04",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "玩具图书馆开放值守",
+          "venueAtArrival": "一层 少儿阅览区·玩具图书馆",
+          "timeLabel": "10:15–10:35",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-05",
+        "arrival": {
+          "code": "T2-05",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子绘本共读：《好饿的毛毛虫》",
+          "venueAtArrival": "一层 少儿阅览室·绘本角①",
+          "timeLabel": "10:40–11:00",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-06",
+        "arrival": {
+          "code": "T2-06",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“小小管理员”职业体验（第一场）",
+          "venueAtArrival": "一层 少儿阅览室·全区域",
+          "timeLabel": "11:05–11:25",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-07",
+        "arrival": {
+          "code": "T2-07",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿阅读指导：分级阅读咨询",
+          "venueAtArrival": "一层 少儿服务台·阅读指导席",
+          "timeLabel": "11:30–11:50",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-08",
+        "arrival": {
+          "code": "T2-08",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子室午间值守与安全巡视",
+          "venueAtArrival": "一层 亲子活动室",
+          "timeLabel": "11:55–12:15",
+          "sectionTitle": "上午板块 · 少儿与亲子",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-09",
+        "arrival": {
+          "code": "T2-09",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“馆员带你逛书架”导览服务",
+          "venueAtArrival": "一层 少儿阅览室·书架导览路线（起点：少儿服务台）",
+          "timeLabel": "12:20–12:40",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-10",
+        "arrival": {
+          "code": "T2-10",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "午间动画赏析：《国漫经典》",
+          "venueAtArrival": "一层 少儿视听室",
+          "timeLabel": "12:45–13:05",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-11",
+        "arrival": {
+          "code": "T2-11",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“绘本剧场”道具排练协助",
+          "venueAtArrival": "一层 亲子活动室·小舞台",
+          "timeLabel": "13:10–13:30",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-12",
+        "arrival": {
+          "code": "T2-12",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿借还高峰协助",
+          "venueAtArrival": "一层 少儿服务台·借还机",
+          "timeLabel": "13:35–13:55",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-14",
+        "arrival": {
+          "code": "T2-14",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“小小管理员”职业体验（第二场）",
+          "venueAtArrival": "一层 少儿阅览室·全区域",
+          "timeLabel": "14:25–14:45",
+          "sectionTitle": "午间衔接 · 借阅与服务席位",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-15",
+        "arrival": {
+          "code": "T2-15",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿手工：节气折纸（冬至）",
+          "venueAtArrival": "一层 亲子活动室·手工桌",
+          "timeLabel": "14:50–15:10",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-16",
+        "arrival": {
+          "code": "T2-16",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子阅读沙龙：如何陪孩子读绘本",
+          "venueAtArrival": "一层 亲子活动室·围坐区",
+          "timeLabel": "15:15–15:35",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-17",
+        "arrival": {
+          "code": "T2-17",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿数字资源体验：动画绘本数据库",
+          "venueAtArrival": "一层 少儿阅览区·少儿数字角",
+          "timeLabel": "15:40–16:00",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-18",
+        "arrival": {
+          "code": "T2-18",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“故事接力”集体共读",
+          "venueAtArrival": "一层 少儿阅览室·绘本角②",
+          "timeLabel": "16:05–16:25",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-19",
+        "arrival": {
+          "code": "T2-19",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "绘本展示架更新与推荐",
+          "venueAtArrival": "一层 少儿阅览室·新书展示架",
+          "timeLabel": "16:30–16:50",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-20",
+        "arrival": {
+          "code": "T2-20",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "放学时段少儿人流疏导",
+          "venueAtArrival": "一层 少儿阅览室入口",
+          "timeLabel": "16:55–17:15",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-21",
+        "arrival": {
+          "code": "T2-21",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“晚安故事”录制协助",
+          "venueAtArrival": "一层 少儿视听室·录音角",
+          "timeLabel": "17:20–17:40",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-22",
+        "arrival": {
+          "code": "T2-22",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿区闭架整理与安全检查",
+          "venueAtArrival": "一层 少儿阅览室/亲子室/玩具馆",
+          "timeLabel": "17:45–18:05",
+          "sectionTitle": "下午板块 · 青少年与数字资源",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-23",
+        "arrival": {
+          "code": "T2-23",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "晚间亲子借阅接待",
+          "venueAtArrival": "一层 少儿服务台",
+          "timeLabel": "18:10–18:30",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-24",
+        "arrival": {
+          "code": "T2-24",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "“晚安故事屋”晚间讲读",
+          "venueAtArrival": "一层 少儿阅览室·故事屋",
+          "timeLabel": "18:35–18:55",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-25",
+        "arrival": {
+          "code": "T2-25",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "亲子手作：新年挂饰（预热）",
+          "venueAtArrival": "一层 亲子活动室·手工桌",
+          "timeLabel": "19:00–19:20",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-26",
+        "arrival": {
+          "code": "T2-26",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿区夜间清点与交接",
+          "venueAtArrival": "一层 少儿服务台·交接点",
+          "timeLabel": "19:25–19:45",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      },
+      {
+        "code": "T2-27",
+        "arrival": {
+          "code": "T2-27",
+          "teamId": "T2",
+          "teamName": "接待二组",
+          "name": "少儿部晚间闭馆引导",
+          "venueAtArrival": "一层 少儿阅览室各出口",
+          "timeLabel": "19:50–20:10",
+          "sectionTitle": "晚间板块 · 全民阅读与推广",
+          "arrivedAt": "2026-12-09T16:58:39.237Z",
+          "arrivedAtText": "2026-12-09 16:58:39",
+          "receiptCode": "HB-20261209-T2-V1",
+          "receiptId": "RCP-7ccbb9d64a4f",
+          "versionSeq": 1,
+          "operator": "接待值班台"
+        }
+      }
+    ],
+    "blockedChanged": [
+      {
+        "code": "T2-13",
+        "name": "少儿科学小实验：火山喷发",
+        "oldVenue": "一层 少儿阅览区·科学实验角A",
+        "newVenue": "一层 多功能报告厅·实验操作区（器材组临时调整）",
+        "changes": {
+          "venue": {
+            "from": "一层 少儿阅览区·科学实验角A",
+            "to": "一层 多功能报告厅·实验操作区（器材组临时调整）"
+          }
+        },
+        "latestReceiptCode": "HB-20261209-T2-V2"
+      }
+    ],
+    "blockedMissing": [],
+    "counts": {
+      "newly": 0,
+      "already": 26,
+      "blockedChanged": 1,
+      "blockedMissing": 0,
+      "totalArrived": 80,
+      "totalItems": 80
+    }
+  },
+  "apiLeakScan": {
+    "scannedBodies": 60,
+    "leaks": []
+  },
+  "pdfCheck": {
+    "pdfCount": 3,
+    "allUnder2MiB": true,
+    "allHeadersRepeated": true,
+    "allCjkReadable": true,
+    "allLeakClean": true,
+    "pdfs": [
+      {
+        "file": "/workspace/artifacts/print/打印回执-T1-HB-20261209-T1-V1.pdf",
+        "name": "打印回执-T1-HB-20261209-T1-V1.pdf",
+        "bytes": 763653,
+        "pageCount": 4,
+        "pages": [
+          {
+            "page": 1,
+            "chars": 1453,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p1.png"
+          },
+          {
+            "page": 2,
+            "chars": 1584,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p2.png"
+          },
+          {
+            "page": 3,
+            "chars": 1594,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p3.png"
+          },
+          {
+            "page": 4,
+            "chars": 1176,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T1-HB-20261209-T1-V1-p4.png"
+          }
+        ],
+        "under2MiB": true,
+        "headerRepeatedEveryPage": true,
+        "cjkReadable": true,
+        "receiptCodesFound": [
+          "HB-20261209-T1-V1"
+        ],
+        "leakHits": [],
+        "leakClean": true
+      },
+      {
+        "file": "/workspace/artifacts/print/打印回执-T2-HB-20261209-T2-V1.pdf",
+        "name": "打印回执-T2-HB-20261209-T2-V1.pdf",
+        "bytes": 748781,
+        "pageCount": 4,
+        "pages": [
+          {
+            "page": 1,
+            "chars": 1433,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p1.png"
+          },
+          {
+            "page": 2,
+            "chars": 1565,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p2.png"
+          },
+          {
+            "page": 3,
+            "chars": 1546,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p3.png"
+          },
+          {
+            "page": 4,
+            "chars": 1136,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T2-HB-20261209-T2-V1-p4.png"
+          }
+        ],
+        "under2MiB": true,
+        "headerRepeatedEveryPage": true,
+        "cjkReadable": true,
+        "receiptCodesFound": [
+          "HB-20261209-T2-V1"
+        ],
+        "leakHits": [],
+        "leakClean": true
+      },
+      {
+        "file": "/workspace/artifacts/print/打印回执-T3-HB-20261209-T3-V1.pdf",
+        "name": "打印回执-T3-HB-20261209-T3-V1.pdf",
+        "bytes": 684717,
+        "pageCount": 4,
+        "pages": [
+          {
+            "page": 1,
+            "chars": 1372,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p1.png"
+          },
+          {
+            "page": 2,
+            "chars": 1530,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p2.png"
+          },
+          {
+            "page": 3,
+            "chars": 1498,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p3.png"
+          },
+          {
+            "page": 4,
+            "chars": 920,
+            "headerCodeCol": true,
+            "headerVenueCol": true,
+            "headerTimeCol": true,
+            "render": "pdf-pages/打印回执-T3-HB-20261209-T3-V1-p4.png"
+          }
+        ],
+        "under2MiB": true,
+        "headerRepeatedEveryPage": true,
+        "cjkReadable": true,
+        "receiptCodesFound": [
+          "HB-20261209-T3-V1"
+        ],
+        "leakHits": [],
+        "leakClean": true
+      }
+    ]
+  },
+  "finishedAt": "2026-12-09T16:58:44.409Z",
+  "failureCount": 0
+}
